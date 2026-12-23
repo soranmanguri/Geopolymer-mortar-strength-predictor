@@ -296,7 +296,7 @@ with right:
         st.markdown("**Validated model performance**")
         m1, m2 = st.columns(2)
         m1.metric("R² · 10-fold CV", "0.925")
-        m2.metric("RMSE · 10-fold CV", "4.35 MPa")
+        m2.metric("RMSE · 10-fold CV", "4.36 MPa")
         m1.metric("R² · MC (100×)", "0.887")
         m2.metric("RMSE · MC (100×)", "5.00 MPa")
 
